@@ -147,7 +147,7 @@ const ResetPassword = () => {
                 <input
                   type="text"
                   maxLength="1"
-                  key={index}
+                  key={'otp-' + index}
                   required
                   className="w-12 h-12 bg-[#333A5c] text-white text-xl text-center rounded-md"
                   ref={(el) => (inputRefs.current[index] = el)}

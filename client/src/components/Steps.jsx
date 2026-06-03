@@ -5,7 +5,7 @@ import { motion } from "motion/react"
 const Steps = () => {
   return (
     <motion.div 
-      initial={{opacity:'0.2', y:100}}
+      initial={{opacity: 0.2, y:100}}
      transition={{duration:1}}
      whileInView={{opacity:1 , y:0}}
      viewport={{once:true}}
@@ -15,7 +15,7 @@ const Steps = () => {
 
       <div className='space-y-4 w-full max-w-3xl text-sm'>
         {stepsData.map((item,index)=>(
-            <div key={index}
+            <div key={'step-' + index}
             className='flex items-center gap-4 p-5 px-8 bg-white/20 shadow-md cursor-pointer border hover:scale-[1.02] transition-all duration-300 rounded-lg'>
                  <img width={40} src={item.icon} alt="" />
                  <div>
